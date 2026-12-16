@@ -2,6 +2,8 @@
 
 # Global Quran MCP server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-globalquran-globalquran-mcp-b0641751/badge.svg)](https://www.tensorblock.co/mcp/servers/github-globalquran-globalquran-mcp-b0641751)
+
 **Give any AI assistant the Quran.** Arabic text, about 95 translations in 41 languages, tafsir, transliteration and recitation audio, from [globalquran.com](https://globalquran.com). Free and open: there's no sign-in, it only reads, and it stores nothing.
 
 | | |
